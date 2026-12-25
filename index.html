@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaef">
+  <title>Bamby Childcare · Local babysitting at home</title>
+  <meta name="description" content="Explore local babysitting with Bamby Childcare. Try the calendar, see an estimated cost and put together a message to ask about your dates.">
+  <meta property="og:title" content="Bamby Childcare · Little ones in good hands">
+  <meta property="og:description" content="Local babysitting in your own home. Preview the booking calendar and plan your next evening out.">
+  <meta property="og:image" content="https://woodsjasper.github.io/bambi/assets/storytime.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="booking.css">
+  <script defer src="booking.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16.5" rx="3"/><path d="M7.5 2.5v5m9-5v5M3 10.5h18M8 15h.4m3.4 0h.4m3.4 0h.4m-8 3.3h.4m3.4 0h.4"/></symbol>
+      <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="heart" viewBox="0 0 60 56"><path d="M31.4 50.9C24.3 43 3 31.5 3.8 15.8 4.4 4.3 18.4-1 28.6 21.3 30.9 6.5 43.4-1.6 51.5 5.2 62.1 14.3 49.3 35.8 30.1 52.7" stroke="currentColor" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+    </defs>
+  </svg>
+  <div class="stripe"></div>
+  <header class="wrap masthead">
+    <a class="brand" href="#top" aria-label="Bamby Childcare home"><img src="assets/bamby.svg" width="211" height="85" alt="Bamby Childcare"></a>
+    <nav id="navigation" aria-label="Main">
+      <a href="#availability">Availability</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+    <button class="primary header-book" data-book>Book a sitter</button>
+    <button class="menu" aria-label="Open menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="intro">
+      <div class="welcome">
+        <h1 id="intro">Little ones in<br><em>good hands.</em>
+          <svg class="love" aria-hidden="true" viewBox="0 0 60 56"><use href="#heart"/></svg>
+          <svg class="swoop" viewBox="0 0 362 28" aria-hidden="true" preserveAspectRatio="none"><path fill="currentColor" d="M1 24Q70 3 196 2C276 0 349 7 360 14Q364 17 356 17C261 6 115 8 18 25 8 27-4 29 1 24Z"/><path d="M113 19q140-13 205 1" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        </h1>
+        <p>Local babysitting in the comfort of your own home. From afternoon playtime to one more bedtime story.</p>
+        <div class="hero-actions">
+          <button class="primary" data-book><svg class="icon" aria-hidden="true"><use href="#cal"/></svg>Check availability</button>
+          <a class="underline" href="#how">How it works</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img class="storytime" src="assets/storytime.webp" width="1402" height="1122" alt="A young girl and a babysitter laughing together over a picture book" fetchpriority="high">
+        <svg class="rays" viewBox="0 0 90 90" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path d="M16 43Q14 27 20 7M38 55Q52 32 68 21M52 77Q69 68 85 68"/></svg>
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 180 180">
+            <defs>
+              <path id="arc-top" d="M28 94a62 62 0 1 1 124 0"/>
+              <path id="arc-bottom" d="M20 90a70 70 0 0 0 140 0"/>
+            </defs>
+            <path class="stamp" fill="#fac5cc"/>
+            <circle cx="90" cy="90" r="78" fill="none" stroke="currentColor" stroke-width="1.1"/>
+            <text><textPath href="#arc-top" startOffset="50%">BAMBY CHILDCARE</textPath></text>
+            <text><textPath href="#arc-bottom" startOffset="50%">EST. 2026</textPath></text>
+            <path d="M30 114c-10-6-5-12 0-7 5-6 10 1 0 7m120 0c-10-6-5-12 0-7 5-6 10 1 0 7" fill="currentColor"/>
+          </svg>
+          <img src="assets/fawn.webp" alt="" width="1254" height="1254">
+        </div>
+      </figure>
+    </section>
+
+    <section id="availability" class="availability">
+      <div class="wrap">
+        <div class="av-top">
+          <h2>Availability</h2>
+          <div class="week-controls">
+            <button aria-label="Previous week" class="circle previous"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+            <span class="week" aria-live="polite"></span>
+            <button aria-label="Next week" class="circle next"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+          </div>
+          <button class="text-calendar" data-book><svg class="icon" aria-hidden="true"><use href="#cal"/></svg>Full calendar</button>
+        </div>
+        <p class="sample">Preview calendar with example hours. Choose a day to see your estimated price.</p>
+        <div class="days" role="group" aria-label="Choose a day for babysitting"></div>
+        <noscript>Please enable JavaScript to try the booking calendar.</noscript>
+      </div>
+    </section>
+    <section class="guide wrap" id="how">
+      <div class="guide-copy">
+        <h2>How it <em>works</em></h2>
+        <ol>
+          <li><h3>Find a day</h3><p>Pick a date on the calendar to see the hours available. You can look up to three months ahead.</p></li>
+          <li><h3>Choose your hours</h3><p>Set your start and finish times and let us know how many children will be at home. You’ll see the estimated cost straight away.</p></li>
+          <li><h3>Get in touch</h3><p>Review your plans, then copy your enquiry into a Facebook message to Bamby. Your booking is only confirmed once you’ve agreed the details together.</p></li>
+        </ol>
+      </div>
+      <div id="pricing" class="rates">
+        <div class="rate-inner">
+          <img loading="lazy" src="assets/fawn.webp" width="1254" height="1254" alt="">
+          <h2>Our hourly rate</h2>
+          <div class="rate"><span data-price="1">£13</span> <em>/ hour</em></div>
+          <p>Two hours for <span data-price="2">£26</span>, or three for <span data-price="3">£39</span>.<br>Half-hours are <span data-price="0.5">£6.50</span> each.</p>
+          <button class="primary" data-book>Plan a booking</button>
+          <p class="small">Example pricing for this preview.</p>
+        </div>
+      </div>
+    </section>
+    <section id="faq" class="faq wrap">
+      <div>
+        <h2>Questions?</h2>
+        <a class="underline" href="https://www.facebook.com/profile.php?id=61591981316807" target="_blank" rel="noopener noreferrer">Ask Bamby on Facebook</a>
+      </div>
+      <div class="questions">
+        <details><summary>Does the calendar make a booking?</summary><p>It’s a preview with example hours. You can put together an enquiry here, then send it yourself on Facebook. No payment is taken and no time is held.</p></details>
+        <details><summary>Do you cover my area?</summary><p>We offer local babysitting at home. Send your town or village to <a href="https://www.facebook.com/profile.php?id=61591981316807" target="_blank" rel="noopener noreferrer">Bamby on Facebook</a> to check. There’s no need to share your full address at this stage.</p></details>
+        <details><summary>Can we chat before the first visit?</summary><p>Of course. Get in touch to introduce your family and ask about experience, references or meeting first. It’s a good time to talk through anything from favourite games to the bedtime routine.</p></details>
+        <details><summary>What if I need different hours?</summary><p>Send a message with the dates and times you have in mind. We can check whether a different start time or a regular slot would work.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a href="#top" class="brand" aria-label="Bamby Childcare home"><img src="assets/bamby.svg" width="211" height="85" alt="Bamby Childcare"></a>
+      <p>© 2026 Bamby Childcare</p>
+      <a href="https://www.facebook.com/profile.php?id=61591981316807" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="#top">Back to top</a>
+    </div>
+    <div class="stripe"></div>
+  </footer>
+  <dialog id="booking"></dialog>
+</body>
+</html>
